@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>vanS Candle — Lightness, Redefined</title>
+  <meta name="description"
+    content="vanS Candle — premium, handcrafted candles made from 100% natural soy wax and botanical essences. Experience lightness, redefined." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Floating background orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+    <span class="orb orb-5"></span>
+  </div>
+
+  <!-- Cursor glow (JS creates this for desktop) -->
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">vanS<span>Candle</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Collection</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+    </ul>
+    <a href="#products" class="nav-cta">Shop Now</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Collection</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#products" class="nav-cta">Shop Now</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-content reveal">
+      <div class="hero-badge">✦ Hand-poured luxury</div>
+      <h1 class="hero-title">
+        Lightness,<br /><em>redefined.</em>
+      </h1>
+      <p class="hero-subtitle">
+        Crafted from natural soy wax and infused with botanical essences.
+        Every vanS candle elevates your space with warmth and weightless elegance.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">Explore Collection</a>
+        <a href="#about" class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-trust-item">
+          <span class="trust-stars">★★★★★</span>
+          <span class="trust-text">2,400+ happy customers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-candle-wrap">
+        <img src="images/candle_hero.png" alt="vanS Candle signature pastel pink candle in frosted glass"
+          class="hero-candle floating" />
+        <div class="hero-glow"></div>
+      </div>
+      <!-- Decorative floating shapes -->
+      <span class="shape shape-circle floating-slow" aria-hidden="true"></span>
+      <span class="shape shape-ring floating-reverse" aria-hidden="true"></span>
+      <span class="shape shape-dot floating" aria-hidden="true"></span>
+      <span class="shape shape-diamond floating-slow" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <!-- Marquee Banner -->
+  <div class="marquee-banner" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Natural Soy Wax</span>
+      <span class="marquee-dot">◆</span>
+      <span>Hand-Poured</span>
+      <span class="marquee-dot">◆</span>
+      <span>Botanical Scents</span>
+      <span class="marquee-dot">◆</span>
+      <span>40h+ Burn Time</span>
+      <span class="marquee-dot">◆</span>
+      <span>Eco-Friendly</span>
+      <span class="marquee-dot">◆</span>
+      <span>Carbon-Neutral</span>
+      <span class="marquee-dot">◆</span>
+      <span>Natural Soy Wax</span>
+      <span class="marquee-dot">◆</span>
+      <span>Hand-Poured</span>
+      <span class="marquee-dot">◆</span>
+      <span>Botanical Scents</span>
+      <span class="marquee-dot">◆</span>
+      <span>40h+ Burn Time</span>
+      <span class="marquee-dot">◆</span>
+      <span>Eco-Friendly</span>
+      <span class="marquee-dot">◆</span>
+      <span>Carbon-Neutral</span>
+      <span class="marquee-dot">◆</span>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">Born from<br />stillness.</h2>
+          <p class="about-desc">
+            vanS Candle was born from a simple desire — to create moments of
+            pure calm. Each candle is hand-poured with intention, blending
+            premium soy wax with delicately curated botanical fragrances.
+          </p>
+          <p class="about-desc">
+            We believe that light should feel weightless. Our candles are
+            designed to transform any space into a sanctuary of warmth,
+            elegance, and quiet beauty.
+          </p>
+          <a href="#products" class="btn btn-ghost" style="margin-top: 12px;">View Collection →</a>
+        </div>
+        <div class="about-visual reveal">
+          <div class="about-card">
+            <div class="about-stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Natural Soy Wax</span>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-stat">
+              <span class="stat-number">40h+</span>
+              <span class="stat-label">Burn Time</span>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-stat">
+              <span class="stat-number">12</span>
+              <span class="stat-label">Signature Scents</span>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-stat">
+              <span class="stat-number">2.4k+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">The Collection</p>
+        <h2 class="section-title">Scents that float.</h2>
+        <p class="section-subtitle">Each fragrance is a journey — soft, layered, and unforgettable. Filter by mood to
+          find your perfect match.</p>
+      </div>
+
+      <!-- Scent Filter Tabs -->
+      <div class="filter-tabs reveal" id="filterTabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="floral">Floral</button>
+        <button class="filter-tab" data-filter="fresh">Fresh</button>
+        <button class="filter-tab" data-filter="warm">Warm</button>
+        <button class="filter-tab" data-filter="sweet">Sweet</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Product 1 — Midnight Lavender -->
+        <article class="product-card reveal" data-scent="floral" id="product-lavender">
+          <div class="product-img-wrap" style="--card-accent: #d5c6e0;">
+            <img src="images/candle_lavender.png" alt="Midnight Lavender candle in matte ceramic vessel"
+              class="product-img" loading="lazy" />
+            <div class="product-badge">Best Seller</div>
+          </div>
+          <div class="product-info">
+            <div class="product-scent-tag floral">Floral</div>
+            <h3 class="product-name">Midnight Lavender</h3>
+            <p class="product-notes">Lavender · Chamomile · Cedarwood</p>
+            <div class="product-footer">
+              <span class="product-price">$34</span>
+              <button class="btn btn-small btn-cart" id="btn-add-lavender">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 — Golden Peach -->
+        <article class="product-card reveal" data-scent="sweet" id="product-peach">
+          <div class="product-img-wrap" style="--card-accent: #f0d5c0;">
+            <img src="images/candle_peach.png" alt="Golden Peach candle in white cylindrical jar" class="product-img"
+              loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="product-scent-tag sweet">Sweet</div>
+            <h3 class="product-name">Golden Peach</h3>
+            <p class="product-notes">Peach Blossom · Honey · Vanilla</p>
+            <div class="product-footer">
+              <span class="product-price">$32</span>
+              <button class="btn btn-small btn-cart" id="btn-add-peach">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 — Warm Vanilla -->
+        <article class="product-card reveal" data-scent="sweet" id="product-vanilla">
+          <div class="product-img-wrap" style="--card-accent: #f5efe6;">
+            <img src="images/candle_vanilla.png" alt="Warm Vanilla candle in clear glass jar with gold trim"
+              class="product-img" loading="lazy" />
+            <div class="product-badge new">New</div>
+          </div>
+          <div class="product-info">
+            <div class="product-scent-tag sweet">Sweet</div>
+            <h3 class="product-name">Warm Vanilla</h3>
+            <p class="product-notes">Vanilla Bean · Tonka · Sandalwood</p>
+            <div class="product-footer">
+              <span class="product-price">$36</span>
+              <button class="btn btn-small btn-cart" id="btn-add-vanilla">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 — Rose Garden -->
+        <article class="product-card reveal" data-scent="floral" id="product-rose">
+          <div class="product-img-wrap" style="--card-accent: #e8c4c4;">
+            <img src="images/candle_rose.png" alt="Rose Garden candle in matte rose-pink ceramic jar"
+              class="product-img" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="product-scent-tag floral">Floral</div>
+            <h3 class="product-name">Rose Garden</h3>
+            <p class="product-notes">Damask Rose · Peony · Musk</p>
+            <div class="product-footer">
+              <span class="product-price">$38</span>
+              <button class="btn btn-small btn-cart" id="btn-add-rose">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5 — Eucalyptus Breeze -->
+        <article class="product-card reveal" data-scent="fresh" id="product-eucalyptus">
+          <div class="product-img-wrap" style="--card-accent: #c4ddc4;">
+            <img src="images/candle_eucalyptus.png" alt="Eucalyptus Breeze candle in sage green ceramic vessel"
+              class="product-img" loading="lazy" />
+            <div class="product-badge new">New</div>
+          </div>
+          <div class="product-info">
+            <div class="product-scent-tag fresh">Fresh</div>
+            <h3 class="product-name">Eucalyptus Breeze</h3>
+            <p class="product-notes">Eucalyptus · Mint · Green Tea</p>
+            <div class="product-footer">
+              <span class="product-price">$34</span>
+              <button class="btn btn-small btn-cart" id="btn-add-eucalyptus">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6 — Ocean Mist -->
+        <article class="product-card reveal" data-scent="fresh" id="product-ocean">
+          <div class="product-img-wrap" style="--card-accent: #c4d4e8;">
+            <img src="images/candle_ocean.png" alt="Ocean Mist candle in frosted blue glass jar" class="product-img"
+              loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="product-scent-tag fresh">Fresh</div>
+            <h3 class="product-name">Ocean Mist</h3>
+            <p class="product-notes">Sea Salt · Driftwood · White Tea</p>
+            <div class="product-footer">
+              <span class="product-price">$35</span>
+              <button class="btn btn-small btn-cart" id="btn-add-ocean">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 7 — Spiced Cinnamon -->
+        <article class="product-card reveal" data-scent="warm" id="product-cinnamon">
+          <div class="product-img-wrap" style="--card-accent: #d4b896;">
+            <img src="images/candle_cinnamon.png" alt="Spiced Cinnamon candle in terracotta ceramic jar"
+              class="product-img" loading="lazy" />
+            <div class="product-badge">Popular</div>
+          </div>
+          <div class="product-info">
+            <div class="product-scent-tag warm">Warm</div>
+            <h3 class="product-name">Spiced Cinnamon</h3>
+            <p class="product-notes">Cinnamon · Clove · Cardamom</p>
+            <div class="product-footer">
+              <span class="product-price">$33</span>
+              <button class="btn btn-small btn-cart" id="btn-add-cinnamon">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 8 — Amber Noir -->
+        <article class="product-card reveal" data-scent="warm" id="product-amber">
+          <div class="product-img-wrap" style="--card-accent: #d4c4a0;">
+            <img src="images/candle_amber.png" alt="Amber Noir candle in dark amber glass jar with gold accents"
+              class="product-img" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="product-scent-tag warm">Warm</div>
+            <h3 class="product-name">Amber Noir</h3>
+            <p class="product-notes">Amber · Oud · Black Pepper</p>
+            <div class="product-footer">
+              <span class="product-price">$40</span>
+              <button class="btn btn-small btn-cart" id="btn-add-amber">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why vanS Candle -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Why vanS Candle</p>
+        <h2 class="section-title">Made with meaning.</h2>
+        <p class="section-subtitle">Every detail is intentional — from the wax we choose to the boxes we ship in.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal" id="why-natural">
+          <div class="why-icon">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 8c0 8-6 12-6 18a6 6 0 0012 0c0-6-6-10-6-18z" stroke="currentColor" stroke-width="1.5"
+                fill="none" />
+            </svg>
+          </div>
+          <h3 class="why-title">100% Natural</h3>
+          <p class="why-desc">Pure soy wax, cotton wicks, and botanical essential oils. Nothing artificial, ever.</p>
+        </div>
+        <div class="why-card reveal" id="why-handcrafted">
+          <div class="why-icon">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M14 20c2-4 4-6 6-6s4 2 6 6-4 8-6 8-4-4-6-8z" stroke="currentColor" stroke-width="1.5"
+                fill="none" />
+              <line x1="20" y1="14" x2="20" y2="10" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </div>
+          <h3 class="why-title">Hand-Poured</h3>
+          <p class="why-desc">Every candle is crafted by hand in small batches, poured with care and precision.</p>
+        </div>
+        <div class="why-card reveal" id="why-sustainable">
+          <div class="why-icon">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M15 28c0-6 3-10 5-14 2 4 5 8 5 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+              <path d="M12 22c4-2 8 0 8 0s4-2 8 0" stroke="currentColor" stroke-width="1.5" fill="none" />
+            </svg>
+          </div>
+          <h3 class="why-title">Eco-Friendly</h3>
+          <p class="why-desc">Recyclable packaging, carbon-neutral shipping, and sustainably sourced ingredients.</p>
+        </div>
+        <div class="why-card reveal" id="why-longlasting">
+          <div class="why-icon">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="8" stroke="currentColor" stroke-width="1.5" fill="none" />
+              <circle cx="20" cy="20" r="2.5" fill="currentColor" opacity="0.4" />
+              <line x1="20" y1="12" x2="20" y2="15" stroke="currentColor" stroke-width="1.5" />
+              <line x1="20" y1="25" x2="20" y2="28" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </div>
+          <h3 class="why-title">Long-Lasting</h3>
+          <p class="why-desc">40+ hours of clean, even burn. Designed to fill your space for weeks, not days.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What People Say</p>
+        <h2 class="section-title">Loved by thousands.</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal" id="testimonial-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The Midnight Lavender is my absolute favourite. It fills my entire living room
+            with the softest, dreamiest scent. I've never found anything like it."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: var(--clr-lavender);">S</div>
+            <div>
+              <span class="testimonial-name">Sarah M.</span>
+              <span class="testimonial-product">Midnight Lavender</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" id="testimonial-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The packaging alone made me feel like I was opening a luxury gift. The burn time
+            is incredible — weeks of warmth from a single candle."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: var(--clr-peach);">A</div>
+            <div>
+              <span class="testimonial-name">Alex R.</span>
+              <span class="testimonial-product">Warm Vanilla</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" id="testimonial-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"I bought the Ocean Mist for my yoga studio and my clients constantly ask about
+            it. Clean, fresh, and utterly calming. Ordering in bulk now!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: #c4d4e8;">M</div>
+            <div>
+              <span class="testimonial-name">Maya T.</span>
+              <span class="testimonial-product">Ocean Mist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">vanS<span>Candle</span></a>
+          <p class="footer-tagline">Lightness, redefined.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="5" />
+                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Pinterest">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10" />
+                <path
+                  d="M8 21c1-4 2-7 3-10 0-2 0-3 1-4s3-1 3 1c0 2-1 4-1 5s1 2 2 2c3 0 5-3 5-7 0-4-3-6-7-6-5 0-8 3-8 7 0 1 0 3 1 4" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter / X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4l16 16M20 4L4 20" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#products">Collection</a></li>
+            <li><a href="#why">Why vanS</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay in the glow</h4>
+          <p>Get exclusive access to new scents, limited drops, and special offers.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="your@email.com" required id="newsletter-email"
+              aria-label="Email address" />
+            <button type="submit" class="btn btn-primary btn-small" id="btn-subscribe">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 vanS Candle. All rights reserved. Made with ♥ and soy wax.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
